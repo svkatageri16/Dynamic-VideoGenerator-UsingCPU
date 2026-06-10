@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Media & Outputs
+media/
+temp_audio/
+output_videos/
+generated_script.py
+
+# UI Dependencies
+node_modules/
+dist/
+.DS_Store
